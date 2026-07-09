@@ -1,0 +1,5 @@
+Write a small python program that split a restaurant bill with a tip across friends using variable, operator, a function and loop.
+
+Steps
+1. Store a bill total (E+B) and number of people in variable
+2. Write a function split-bill (total, people, 
